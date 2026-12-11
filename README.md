@@ -2,8 +2,8 @@
 
 A spelling bee practice app for the PSIA Grades 4–5 2026–2027 word list. It reads each word aloud, your child types it, and it scores each 20-word test. No account or sign-up needed.
 
-Live site: https://worksheet-forge.github.io/spelling45/
-Setup help for families: https://worksheet-forge.github.io/spelling45/help.html
+Live site: https://worksheet-forge.github.io/Spelling45/
+Setup help for families: https://worksheet-forge.github.io/Spelling45/help.html
 
 ## How it works
 
