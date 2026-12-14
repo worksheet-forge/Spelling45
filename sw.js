@@ -1,6 +1,6 @@
 // Keeps the spelling app and its recordings available offline.
 // Bump SHELL when you change index.html or help.html so phones pick up the new version.
-const SHELL = 'psia45-shell-v1';
+const SHELL = 'psia45-shell-v2';
 const AUDIO = 'psia45-audio';
 const FILES = ['./', 'index.html', 'help.html', 'manifest.webmanifest',
   'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
